@@ -118,3 +118,7 @@ actually is) does.
   make the scientific point (the signature is not a semantic invariant); they are
   not an operational tool for hiding code provenance, and defeating a detector is
   not the same as complying with a licence.
+
+## License
+
+Released under the MIT License — see [LICENSE](LICENSE).
