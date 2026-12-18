@@ -1,0 +1,2 @@
+# Keep host (macOS) build artifacts out of the Linux image; make rebuilds inside.
+build/

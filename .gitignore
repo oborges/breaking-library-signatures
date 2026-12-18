@@ -1,0 +1,6 @@
+# Build output (regenerated inside the container)
+build/
+*.o
+
+# OS cruft
+.DS_Store
